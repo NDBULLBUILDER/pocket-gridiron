@@ -1,4 +1,4 @@
-const VERSION='pocket-gridiron-863ddfa3fb11fc';
+const VERSION='pocket-gridiron-f546b2ebf50806';
 const cachePrefix='pocket-gridiron-release:'+new URL(self.registration.scope).pathname+':';
 const cacheName=cachePrefix+VERSION;
 const priorPageVersion='pocket-gridiron-4b418b7d9e6836';
